@@ -160,12 +160,12 @@
 ### Body
 | Name | Data Type | Number | Description |
 | --- | --- | --- | --- |
-| id | Inteager | `1` | - | 꿈의 제목 |
-| title | String | `1` | - | 꿈의 제목 |
-| description | String | `0...1` | - | 꿈에 대한 상세한 설명, 목표 등 |
-| startAt | Date | `1` | 오늘 날짜 | 꿈 달성을 시작할 날자 |
-| completeBy | Date | `0...1` | - | 꿈을 완료할 기한 |
-| tag | String | `1` | - | 꿈이 속한 태그 |
+| id | Inteager | `1` | 꿈의 제목 |
+| title | String | `1` | 꿈의 제목 |
+| description | String | `0...1` | 꿈에 대한 상세한 설명, 목표 등 |
+| startAt | Date | `1` | 꿈 달성을 시작할 날자 |
+| completeBy | Date | `0...1` | 꿈을 완료할 기한 |
+| tag | String | `1` | 꿈이 속한 태그 |
 
 ```
 {
@@ -208,8 +208,8 @@
 ### Body
 | Name | Data Type | Number | Description |
 | --- | --- | --- | --- |
-| dream | [Dream](#) | `1` | - | 꿈의 상세 정보 |
-| result | [Result](#) | `0...1` | - | 완료된 꿈일 경우 결과 정보 |
+| dream | [Dream](#) | `1` | 꿈의 상세 정보 |
+| result | [Result](#) | `0...1` | 완료된 꿈일 경우 결과 정보 |
 
 ```
 {
