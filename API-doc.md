@@ -229,6 +229,28 @@
 
 <br>
 
+
 # 꿈 결과 추가
+| name | method | url | description |
+| --- | --- | --- | --- |
+| 꿈 결과 추가 | `POST` | /dreams/{dreamId}/result | 꿈 달성시 상세 정보 기록 |
+
+## Request 
+### Header
+| Header Name | Required | Default Value | Description |
+| --- | --- | --- | --- |
+| uid | `true` | - | 토큰을 대신하는 unique id |
+
+### Body
+| Name | Data Type | Required | Default Value | Description |
+| --- | --- | --- | --- | --- |
+| completeAt | Date | `true` | - | 꿈의 달성 일자 |
+| review | String | `true` | - | 꿈 달성에 대한 상세 후기, 달성 내용, 방식 등 |
+| photo | Date | `false` | 오늘 날짜 | 꿈 달성을 시작할 날자 |
+| completeBy | Date | `false` | - | 꿈을 완료할 기한 |
+| tag | String | `true` | - | 꿈이 속한 태그 |
+
+> 작성중....
+
 # 꿈 결과 수정
 # 꿈 결과 삭제
