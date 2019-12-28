@@ -1,13 +1,17 @@
-* [User](#user)
-* [Dream](#dream)
+| Model |
+| --- |
+| [User](#user) |
+| [Dream](#dream) |
 
----
+<br>
 
 # User
 | Name | Data Type | Number | Description |
 | --- | --- | --- | --- |
 | email | String | `1` | 유저 이메일 |
 | nickname | String | `1` | 유저 닉네임 |
+
+<br>
 
 # Dream
 | Name | Data Type | Number | Description |
