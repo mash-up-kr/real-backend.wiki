@@ -1,33 +1,13 @@
 | name | method | url |
 | --- | --- | --- |
-| [회원 가입](#회원-가입) | `POST` | /join |
-| [로그인](#로그인) | `POST` | /login |
-| [회원 탈퇴](#회원-탈퇴) | `DELETE` | /user |
 | [꿈 목록 조회](#꿈-목록-조회) | `GET` | /dreams |
+| [지난 꿈 목록 조회](#꿈-목록-조회) | `GET` | /dreams/history |
+| [단일 꿈 조회](#단일-꿈-조회) | `GET` | /dreams/{dreamId} |
 | [꿈 추가](#꿈-추가) | `POST` | /dreams |
 | [꿈 수정](#꿈-수정) | `PUT` | /dreams/{dreamId} |
 | [꿈 삭제](#꿈-삭제) | `DELETE` | /dreams/{dreamId} |
-| [꿈 조회](#꿈-조회) | `GET` | /dreams/{dreamId} |
 | [꿈 결과 추가](#꿈-결과-추가) | `POST` | /dreams/{dreamId}/results |
 | [꿈 결과 수정](#꿈-결과-수정) | `PUT` | /dreams/{dreamId}/results |
-| [꿈 결과 삭제](#꿈-결과-삭제) | `DELETE` | /dreams/{dreamId}/results |
-
-<br>
-
-# 회원 가입
-| name | method | url | description |
-| --- | --- | --- | --- |
-| 회원 가입 | `POST` | /join | apple 로그인을 통해 얻은 unique id로 회원가입 진행 |
-
-# 로그인
-| name | method | url | description |
-| --- | --- | --- | --- |
-| 로그인 | `POST` | /login | apple 로그인을 통해 얻은 unique id로 로그인 진행 |
-
-# 회원 탈퇴
-| name | method | url | description |
-| --- | --- | --- | --- |
-| 회원 탈퇴 | `DELETE` | /user | 유저와 관련된 정보 모두 삭제하여 회원 탈퇴 |
 
 <br>
 
