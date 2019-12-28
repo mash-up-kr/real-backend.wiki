@@ -123,7 +123,7 @@
 ### Body
 | Name | Data Type | Number | Description |
 | --- | --- | --- | --- |
-| user | [User](#) | `1` | 꿈 작성자 정보 |
+| user | [User](https://github.com/mash-up-kr/real-backend/wiki/Models#user) | `1` | 꿈 작성자 정보 |
 | id | Integer | `1` | 꿈 ID |
 | description | String | `1` | 꿈 상세 설명 |
 | start_at | String | `1` | 시작일 |
@@ -192,7 +192,7 @@
 ### Body
 | Name | Data Type | Number | Description |
 | --- | --- | --- | --- |
-| user | [User](#) | `1` | 꿈 작성자 정보 |
+| user | [User](https://github.com/mash-up-kr/real-backend/wiki/Models#user) | `1` | 꿈 작성자 정보 |
 | id | Integer | `1` | 꿈 ID |
 | description | String | `1` | 꿈 상세 설명 |
 | start_at | String | `1` | 시작일 |
@@ -251,7 +251,7 @@
 ### Body
 | Name | Data Type | Number | Description |
 | --- | --- | --- | --- |
-| user | [User](#) | `1` | 꿈 작성자 정보 |
+| user | [User](https://github.com/mash-up-kr/real-backend/wiki/Models#user) | `1` | 꿈 작성자 정보 |
 | id | Integer | `1` | 꿈 ID |
 | description | String | `1` | 꿈 상세 설명 |
 | start_at | String | `1` | 시작일 |
@@ -326,7 +326,7 @@ Body 없음(성공시 `204 No Content`)
 ### Body
 | Name | Data Type | Number | Description |
 | --- | --- | --- | --- |
-| user | [User](#) | `1` | 꿈 작성자 정보 |
+| user | [User](https://github.com/mash-up-kr/real-backend/wiki/Models#user) | `1` | 꿈 작성자 정보 |
 | id | Integer | `1` | 꿈 ID |
 | description | String | `1` | 꿈 상세 설명 |
 | start_at | String | `1` | 시작일 |
@@ -389,7 +389,7 @@ Body 없음(성공시 `204 No Content`)
 ### Body
 | Name | Data Type | Number | Description |
 | --- | --- | --- | --- |
-| user | [User](#) | `1` | 꿈 작성자 정보 |
+| user | [User](https://github.com/mash-up-kr/real-backend/wiki/Models#user) | `1` | 꿈 작성자 정보 |
 | id | Integer | `1` | 꿈 ID |
 | description | String | `1` | 꿈 상세 설명 |
 | start_at | String | `1` | 시작일 |
