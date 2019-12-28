@@ -26,7 +26,7 @@
 ### Body
 | Name | Data Type | Number | Description |
 | --- | --- | --- | --- |
-| dreams | [Dream](#) | `N` | 꿈에 대한 정보 |
+| dreams | [Dream](https://github.com/mash-up-kr/real-backend/wiki/Models#dream) | `N` | 꿈에 대한 정보 |
 
 ```json
 {
@@ -82,7 +82,7 @@
 ### Body
 | Name | Data Type | Number | Description |
 | --- | --- | --- | --- |
-| dreams | [Dream](#) | `N` | 꿈에 대한 정보 |
+| dreams | [Dream](https://github.com/mash-up-kr/real-backend/wiki/Models#dream) | `N` | 꿈에 대한 정보 |
 
 ```json
 {
