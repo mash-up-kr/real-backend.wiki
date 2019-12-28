@@ -1,6 +1,6 @@
 ## API Documentation
 * [User API](https://github.com/mash-up-kr/real-backend/wiki/User-API)
-* [Dream API](https://github.com/mash-up-kr/real-backend/wiki/API-doc)
+* [Dream API](https://github.com/mash-up-kr/real-backend/wiki/Dream-API)
 
 * [Models]()
 
