@@ -33,7 +33,7 @@
 ### Body
 | Name | Data Type | Number | Description |
 | --- | --- | --- | --- |
-| user | [User]() | `1` | - | 가입한 회원 정보 |
+| user | [User](https://github.com/mash-up-kr/real-backend/wiki/Models#user) | `1` | - | 가입한 회원 정보 |
 | token | String | `1` | - | 토큰 |
 
 ```json
@@ -71,7 +71,7 @@
 ### Body
 | Name | Data Type | Number | Description |
 | --- | --- | --- | --- |
-| user | [User]() | `1` | - | 로그인한 회원 정보 |
+| user | [User](https://github.com/mash-up-kr/real-backend/wiki/Models#user) | `1` | - | 로그인한 회원 정보 |
 | token | String | `1` | - | 토큰 |
 
 ```json
