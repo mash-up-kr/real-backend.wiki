@@ -202,7 +202,7 @@
 | updated_at | String | `1` | 꿈 최종 수정일 |
 | is_completed | Boolean | `1` | 꿈 달성 여부 |
 
-```son
+```json
 {
     "user": {
         "nickname": "test",
